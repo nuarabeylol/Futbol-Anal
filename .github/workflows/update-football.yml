@@ -1,5 +1,7 @@
 name: Update Football Excel Every 60 Minutes
-
+concurrency:
+  group: ${{ github.ref }}
+  cancel-in-progress: false
 on:
   schedule:
     - cron: "0 * * * *"   # Every 60 minutes (UTC; app uses TZ=Europe/Istanbul)
@@ -58,5 +60,6 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "chore: hourly football Excel update ($(TZ=Europe/Istanbul date +\x27%Y-%m-%d %H:%M %Z\x27))"
-            git push
+          git pull --rebase --autostash origin main  
+          git push
           fi
