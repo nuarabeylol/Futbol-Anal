@@ -1,0 +1,12 @@
+2027-01-02 02:14:06,124 [INFO] Starting updater run (date=2027-01-02, dry_run=False)
+2027-01-02 02:14:06,125 [INFO] Backup created: backups/football_final_20270102_021406.xlsx
+2027-01-02 02:14:07,422 [WARNING] Request failed for /sport/football/scheduled-events/2027-01-02: 403 Client Error: Forbidden for url: https://api.sofascore.com/api/v1/sport/football/scheduled-events/2027-01-02 (attempt 1/3)
+2027-01-02 02:14:10,680 [WARNING] Request failed for /sport/football/scheduled-events/2027-01-02: 403 Client Error: Forbidden for url: https://api.sofascore.com/api/v1/sport/football/scheduled-events/2027-01-02 (attempt 2/3)
+2027-01-02 02:14:15,903 [WARNING] Request failed for /sport/football/scheduled-events/2027-01-02: 403 Client Error: Forbidden for url: https://api.sofascore.com/api/v1/sport/football/scheduled-events/2027-01-02 (attempt 3/3)
+2027-01-02 02:14:15,903 [ERROR] Exhausted retries for /sport/football/scheduled-events/2027-01-02
+2027-01-02 02:14:17,151 [WARNING] Request failed for /sport/football/events/live: 403 Client Error: Forbidden for url: https://api.sofascore.com/api/v1/sport/football/events/live (attempt 1/3)
+2027-01-02 02:14:20,394 [WARNING] Request failed for /sport/football/events/live: 403 Client Error: Forbidden for url: https://api.sofascore.com/api/v1/sport/football/events/live (attempt 2/3)
+2027-01-02 02:14:25,619 [WARNING] Request failed for /sport/football/events/live: 403 Client Error: Forbidden for url: https://api.sofascore.com/api/v1/sport/football/events/live (attempt 3/3)
+2027-01-02 02:14:25,619 [ERROR] Exhausted retries for /sport/football/events/live
+2027-01-02 02:14:25,619 [INFO] Parsed 0 scoped events for 2027-01-02
+2027-01-02 02:14:29,269 [INFO] Update complete: {'added': 0, 'updated_live': 0, 'finished_saved': 0, 'skipped_dup': 0} | log=logs/updater_20270102.log
