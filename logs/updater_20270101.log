@@ -1,0 +1,8 @@
+2027-01-01 19:16:31,794 [INFO] Starting updater run (date=2027-01-01, dry_run=True)
+2027-01-01 19:16:31,797 [INFO] Backup created: backups/football_final_20270101_191631.xlsx
+2027-01-01 19:16:33,005 [WARNING] Request failed for /sport/football/scheduled-events/2027-01-01: HTTPSConnectionPool(host='api.sofascore.com', port=443): Max retries exceeded with url: /api/v1/sport/football/scheduled-events/2027-01-01 (Caused by NameResolutionError("HTTPSConnection(host='api.sofascore.com', port=443): Failed to resolve 'api.sofascore.com' ([Errno -3] Temporary failure in name resolution)")) (attempt 1/1)
+2027-01-01 19:16:33,005 [ERROR] Exhausted retries for /sport/football/scheduled-events/2027-01-01
+2027-01-01 19:16:34,209 [WARNING] Request failed for /sport/football/events/live: HTTPSConnectionPool(host='api.sofascore.com', port=443): Max retries exceeded with url: /api/v1/sport/football/events/live (Caused by NameResolutionError("HTTPSConnection(host='api.sofascore.com', port=443): Failed to resolve 'api.sofascore.com' ([Errno -3] Temporary failure in name resolution)")) (attempt 1/1)
+2027-01-01 19:16:34,209 [ERROR] Exhausted retries for /sport/football/events/live
+2027-01-01 19:16:34,209 [INFO] Parsed 0 scoped events for 2027-01-01
+2027-01-01 19:16:51,361 [INFO] Update complete: {'added': 0, 'updated_live': 0, 'finished_saved': 0, 'skipped_dup': 0} | log=logs/updater_20270101.log
